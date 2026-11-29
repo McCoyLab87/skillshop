@@ -1,7 +1,7 @@
 ---
 name: homelab-planning
 title: Plan Your First Home Server
-description: Figure out what to host, what gear you need, and what you can skip.
+description: "Use when sizing a first home server or comparing hardware against planned services, budget, and power. Do not use to troubleshoot a live outage or change a running service."
 tier: free
 ---
 
