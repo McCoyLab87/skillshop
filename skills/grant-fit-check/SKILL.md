@@ -1,7 +1,7 @@
 ---
 name: grant-fit-check
 title: Is This Grant Worth Applying For?
-description: Check the rules and odds of a good fit before spending hours on an application.
+description: "Use when deciding whether to apply for a specific grant and checking eligibility, fit, and effort against funder guidelines. Do not use to write the application or audit its final budget."
 tier: free
 ---
 

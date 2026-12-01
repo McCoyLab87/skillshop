@@ -1,7 +1,7 @@
 ---
 name: honest-status
 title: Tell Me What's Actually Done
-description: Turn messy progress notes into a clear update with proof, blockers, and next steps.
+description: "Use when reporting what happened on a task and separating observed results from drafts, blockers, and assumptions. Do not use to write a plan for work that has not started."
 tier: free
 ---
 
